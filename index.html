@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FixNear — Aapke ghar tak service, ek tap mein</title>
+  <meta name="description" content="FixNear is a home service marketplace app connecting users with verified plumbers, electricians, carpenters and more across India. Book instantly with secure UPI/card payments." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔧%3C/text%3E%3C/svg%3E" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; color: #1F2937; background: #FFF; }
+    .hero { background: linear-gradient(135deg, #6C63FF 0%, #4F46E5 100%); color: white; padding: 80px 24px 100px; text-align: center; }
+    .hero h1 { font-size: 56px; font-weight: 800; margin-bottom: 16px; letter-spacing: -1px; }
+    .hero p { font-size: 22px; opacity: 0.95; max-width: 700px; margin: 0 auto 32px; }
+    .badge { display: inline-block; background: rgba(255,255,255,.2); padding: 8px 18px; border-radius: 999px; font-size: 14px; margin-bottom: 20px; }
+    .cta { display: inline-block; background: white; color: #4F46E5; padding: 14px 32px; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 16px; margin: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+    .cta.secondary { background: transparent; color: white; border: 2px solid white; }
+    section { padding: 80px 24px; max-width: 1100px; margin: 0 auto; }
+    h2 { font-size: 36px; font-weight: 700; text-align: center; margin-bottom: 12px; }
+    .subtitle { text-align: center; color: #6B7280; font-size: 18px; margin-bottom: 56px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .card { background: #F9FAFB; padding: 32px 24px; border-radius: 16px; border: 1px solid #E5E7EB; }
+    .card .emoji { font-size: 48px; margin-bottom: 12px; }
+    .card h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+    .card p { color: #6B7280; font-size: 15px; }
+    .stats { background: #F3F4F6; }
+    .stats .grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .stat { text-align: center; }
+    .stat .num { font-size: 48px; font-weight: 800; color: #6C63FF; }
+    .stat .label { color: #6B7280; font-size: 16px; }
+    .how { background: #FAFAFA; }
+    .step { display: flex; align-items: flex-start; gap: 16px; padding: 16px 0; }
+    .step .n { background: #6C63FF; color: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+    .pricing-card { background: white; border: 2px solid #E5E7EB; padding: 32px; border-radius: 16px; text-align: center; }
+    .pricing-card .price { font-size: 48px; font-weight: 800; color: #6C63FF; margin: 12px 0; }
+    .pricing-card .price small { font-size: 18px; color: #6B7280; }
+    .pricing-card ul { list-style: none; margin: 24px 0; text-align: left; }
+    .pricing-card li { padding: 8px 0; padding-left: 24px; position: relative; }
+    .pricing-card li::before { content: '✓'; position: absolute; left: 0; color: #10B981; font-weight: 700; }
+    footer { background: #1F2937; color: white; padding: 60px 24px 30px; text-align: center; }
+    footer .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 24px; margin-bottom: 24px; }
+    footer a { color: #D1D5DB; text-decoration: none; font-size: 15px; }
+    footer a:hover { color: white; }
+    footer .copyright { color: #9CA3AF; font-size: 14px; padding-top: 24px; border-top: 1px solid #374151; }
+    .contact-info { background: #6C63FF; color: white; }
+    .contact-info h2, .contact-info .subtitle { color: white; }
+    .contact-info .subtitle { opacity: 0.9; }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 800px; margin: 40px auto 0; }
+    .contact-item { background: rgba(255,255,255,.1); padding: 24px; border-radius: 12px; text-align: center; }
+    .contact-item .emoji { font-size: 32px; margin-bottom: 8px; }
+    .contact-item .label { font-size: 14px; opacity: 0.8; margin-bottom: 4px; }
+    .contact-item .value { font-size: 18px; font-weight: 600; }
+    .contact-item a { color: white; text-decoration: none; }
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 36px; }
+      .hero p { font-size: 18px; }
+      h2 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <span class="badge">🚀 Launching Soon on Play Store & App Store</span>
+    <h1>FixNear</h1>
+    <p>Aapke ghar tak verified service providers — Plumber, Electrician, Carpenter, AC Repair & more. Ek tap mein booking, 100% safe payment.</p>
+    <a href="#contact" class="cta">Get Notified</a>
+    <a href="#how" class="cta secondary">How It Works</a>
+  </header>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <p class="subtitle">9+ home service categories, available 24x7 (emergency surcharge applies after 8 PM)</p>
+    <div class="grid">
+      <div class="card"><div class="emoji">🔧</div><h3>Plumber</h3><p>Tap leaks, pipe issues, bathroom fittings, water tank installation.</p></div>
+      <div class="card"><div class="emoji">⚡</div><h3>Electrician</h3><p>Wiring, fan/light installation, MCB issues, inverter setup.</p></div>
+      <div class="card"><div class="emoji">🪛</div><h3>Carpenter</h3><p>Furniture repair, door fixing, custom shelves, polish work.</p></div>
+      <div class="card"><div class="emoji">❄️</div><h3>AC Repair</h3><p>AC servicing, gas refill, installation, deep cleaning.</p></div>
+      <div class="card"><div class="emoji">🧹</div><h3>Home Cleaning</h3><p>Deep cleaning, kitchen, bathroom, sofa & carpet shampoo.</p></div>
+      <div class="card"><div class="emoji">🚗</div><h3>Car Mechanic</h3><p>On-site car service, battery, breakdown assistance.</p></div>
+      <div class="card"><div class="emoji">🐛</div><h3>Pest Control</h3><p>Cockroach, mosquito, termite & general pest treatment.</p></div>
+      <div class="card"><div class="emoji">🎨</div><h3>Painter</h3><p>Interior/exterior painting, wallpaper, texture finish.</p></div>
+      <div class="card"><div class="emoji">🔩</div><h3>Appliance Repair</h3><p>Washing machine, refrigerator, microwave, geyser.</p></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="how">
+    <h2>How It Works</h2>
+    <p class="subtitle">From booking to completion, in 4 simple steps</p>
+    <div style="max-width:700px;margin:0 auto;">
+      <div class="step"><div class="n">1</div><div><h3>Select Service</h3><p>Choose from 9+ categories — plumber, electrician, carpenter etc.</p></div></div>
+      <div class="step"><div class="n">2</div><div><h3>Confirm Location</h3><p>Pin your exact address — provider will reach you with live tracking.</p></div></div>
+      <div class="step"><div class="n">3</div><div><h3>Pay Securely</h3><p>UPI / Card / Net Banking via Razorpay — 100% safe and PCI-DSS compliant.</p></div></div>
+      <div class="step"><div class="n">4</div><div><h3>Service & Rate</h3><p>Verified KYC provider arrives, completes work with OTP verification, you rate them.</p></div></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <h2>Why FixNear?</h2>
+    <p class="subtitle">Built for Indian households with safety, speed and trust at the core</p>
+    <div class="grid">
+      <div class="stat"><div class="num">100%</div><div class="label">KYC Verified Providers</div></div>
+      <div class="stat"><div class="num">10km</div><div class="label">Local Service Radius</div></div>
+      <div class="stat"><div class="num">60s</div><div class="label">Avg Provider Response</div></div>
+      <div class="stat"><div class="num">24×7</div><div class="label">Emergency Support</div></div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section>
+    <h2>Safety & Trust</h2>
+    <p class="subtitle">Every provider is fully verified before they can accept bookings</p>
+    <div class="grid">
+      <div class="card"><div class="emoji">🆔</div><h3>Aadhaar Verified</h3><p>All providers KYC'd with Aadhaar, PAN & live selfie. Admin manually approves each application.</p></div>
+      <div class="card"><div class="emoji">⭐</div><h3>Rating System</h3><p>User ratings keep quality high. Providers below 3-star are auto-reviewed.</p></div>
+      <div class="card"><div class="emoji">🔐</div><h3>OTP Verification</h3><p>Service start & complete locked behind OTP — no fake completions, no fraud.</p></div>
+      <div class="card"><div class="emoji">💸</div><h3>Easy Refunds</h3><p>If no provider is available within 1 hour, automatic refund via Razorpay.</p></div>
+      <div class="card"><div class="emoji">📍</div><h3>Live Tracking</h3><p>See your provider's exact location on the map until they arrive.</p></div>
+      <div class="card"><div class="emoji">🚫</div><h3>Block & Report</h3><p>One-tap report system. Bad actors blocked permanently by admin.</p></div>
+    </div>
+  </section>
+
+  <!-- PRICING / PAYMENT -->
+  <section class="how">
+    <h2>Transparent Pricing</h2>
+    <p class="subtitle">Service charge is fixed at booking. Materials charged separately at actual cost.</p>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));max-width:800px;margin:0 auto;">
+      <div class="pricing-card">
+        <h3>🌅 Normal Booking</h3>
+        <div class="price">₹500<small>+</small></div>
+        <p style="color:#6B7280">Standard service rate (9 AM – 7:59 PM)</p>
+        <ul>
+          <li>Verified provider</li>
+          <li>Live tracking</li>
+          <li>OTP-verified completion</li>
+          <li>Standard response time</li>
+        </ul>
+      </div>
+      <div class="pricing-card" style="border-color:#6C63FF;background:#F5F3FF;">
+        <h3>⚡ Emergency Booking</h3>
+        <div class="price">+50%</div>
+        <p style="color:#6B7280">Surcharge after 8 PM or urgent requests</p>
+        <ul>
+          <li>Priority routing</li>
+          <li>Faster acceptance (60s)</li>
+          <li>Night hours service</li>
+          <li>Available 24×7</li>
+        </ul>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:32px;color:#9CA3AF;font-size:14px;">💳 We accept UPI, Credit / Debit Cards, Net Banking via Razorpay (PCI-DSS Level 1 certified)</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-info">
+    <h2>Get In Touch</h2>
+    <p class="subtitle">We typically respond within 24 hours on business days</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="emoji">📧</div>
+        <div class="label">Support Email</div>
+        <div class="value"><a href="/cdn-cgi/l/email-protection#57333e303e23363b2336343f6417303a363e3b7934383a"><span class="__cf_email__" data-cfemail="7b1f121c120f1a170f1a1813483b1c161a121755181416">[email&#160;protected]</span></a></div>
+      </div>
+      <div class="contact-item">
+        <div class="emoji">🏢</div>
+        <div class="label">Business Name</div>
+        <div class="value">FixNear (Tach3)</div>
+      </div>
+      <div class="contact-item">
+        <div class="emoji">📍</div>
+        <div class="label">Service Area</div>
+        <div class="value">India (Pan-India launch)</div>
+      </div>
+      <div class="contact-item">
+        <div class="emoji">📱</div>
+        <div class="label">Mobile App</div>
+        <div class="value">Launching Soon</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="refund.html">Refund Policy</a>
+      <a href="delete-account.html">Delete Account</a>
+      <a href="/cdn-cgi/l/email-protection#690d000e001d08051d080a015a290e04080005470a0604">Contact</a>
+    </div>
+    <p class="copyright">© 2026 FixNear (Tach3). All rights reserved. | Made with ❤️ in India</p>
+  </footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"7f7b0fd8732c4326aae4b9d58d5c514a","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
